@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="ro">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="author" content="Gavriliuc Olivia">
+    <meta name="keywords" content="studio arhitectură, sustenabilitate, autenticitate, proiectare">
+    <meta name="description" content="Pagina unui studio de arhitectură din București">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Studio Arhitectură - Andrei Popescu</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <style>
+        body {
+            background-color: rgb(206, 198, 191);
+            animation: fadeIn 0.6s ease;
+        }
+
+        h1 {
+            color: rgb(79, 75, 72);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            outline: 2px solid rgb(79, 75, 72);
+            background-color: white;
+            padding: 20px;
+            margin-top: 20px;
+            margin-bottom: 0px;
+        }
+
+        h2 {
+            font-size: 32px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            color: rgb(79, 75, 72);
+            margin-top: 70px;
+            margin-bottom: 35px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid rgb(79, 75, 72);
+            text-transform: uppercase;
+        }
+
+        h3 {
+            font-size: 22px;
+            font-weight: 500;
+            color: rgb(79, 75, 72);
+            margin-top: 40px;
+            margin-bottom: 15px;
+            position: relative;
+            padding-left: 15px;
+        }
+
+        .navbar {
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        footer {
+            background-color: white;
+            padding: 40px 20px;
+            margin-top: 80px;
+            border-top: 2px solid rgb(79, 75, 72);
+        }
+
+        a,
+        button {
+            transition: all 0.3s ease;
+        }
+    </style>
+
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <img src="house.png" alt="Pictogramă casă" width="32" height="32">
+                <span>Studio AP</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="#despre">Despre studio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#proiecte">Proiecte reprezentative</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#servicii">Servicii și prețuri</a>
+                    </li>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container py-5 text-center">
+        <h1 class="display-5 fw-bold">Studio Arhitectură - Andrei Popescu</h1>
+        <p class="lead">Design interior contemporan, sustenabil și centrat pe om</p>
+        <a href="#proiecte" class="btn btn-dark btn-lg">Vezi proiecte reprezentative</a>
+    </div>
+
+    <div id="carouselExampleCaptions" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">.
+                <img src="work1.jpg" class="d-block w-100" alt="Interior modern">
+                <div class="carousel-caption d-none d-md-block">
+                    <p>Studio Arhitectură Andrei Popescu</p>
+                    <p>Andrei Popescu</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="work-3480187_1280.jpg" class="d-block w-100" alt="Spațiu de lucru contemporan">
+                <div class="carousel-caption d-none d-md-block">
+                    <p>Studio Arhitectură</p>
+                    <p>Andrei Popescu</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="work7.jpg" class="d-block w-100"
+                    alt="Amenajare interioară cu design minimalist și lumină naturală">
+                <div class="carousel-caption d-none d-md-block">
+                    <p>Studio Arhitectură</p>
+                    <p> Andrei Popescu</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="ruler-1246653_1280.jpg" class="d-block w-100"
+                    alt="Imagine cu 4 obiecte, riglă, creion, radieră și ascuțitoare">
+                <div class="carousel-caption d-none d-md-block">
+                    <p>Studio Arhitectură</p>
+                    <p> Andrei Popescu</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="pexels-photo-963486.jpeg" class="d-block w-100"
+                    alt="Fundal de studio minimalist cu un scaun">
+                <div class="carousel-caption d-none d-md-block">
+                    <p>Studio Arhitectură</p>
+                    <p> Andrei Popescu</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <div class="m-2 p-3">
+        <h2 id="despre">Despre studio</h2>
+        <h3>Misiune</h3>
+        <div class="shadow-sm p-3 mb-5 bg-body-tertiary rounded">
+            <p>Punem oamenii și modul lor real de a locui în centrul fiecărei decizii de design interior. Creăm spații
+                armonioase, funcționale și calde, care dau sens rutinei zilnice și susțin o stare de bine autentică. Fie
+                că vorbim despre living, bucătărie, dormitor, baie sau spații hibride, ne dorim să oferim interioare
+                coerente, clare și durabile.</p>
+            <p>Estetica noastră favorizează simplitatea rafinată, texturile naturale și echilibrul dintre lumina
+                adecvată,
+                materialitate și ergonomie. Fiecare amenajare pornește de la un concept solid, adaptat oamenilor care
+                vor trăi în ea.</p>
+        </div>
+
+        <h3>Valori</h3>
+
+        <div class="card h-100 text-center shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Integritate</h5>
+                <p class="card-text">Luăm decizii transparente, argumentate, care urmăresc calitatea pe termen lung și
+                    confortul real al utilizatorilor.</p>
+            </div>
+        </div>
+
+        <div class="card h-100 text-center shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Răbdare</h5>
+                <p class="card-text">Lăsăm ideile bune să se maturizeze și încurajăm un proces colaborativ în care
+                    dialogul
+                    cu beneficiarul este esențial.</p>
+            </div>
+        </div>
+
+        <div class="card h-100 text-center shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Responsabilitate</h5>
+                <p class="card-text">Alegem materiale sănătoase, cu impact redus asupra mediului, și soluții
+                    eficiente energetic pentru iluminat, climatizare și izolare.</p>
+            </div>
+        </div>
+
+        <div class="card h-100 text-center shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Atenție la detaliu</h5>
+                <p class="card-text">Înțelegem modul de viață al fiecărui client și îl traducem în spații care îi
+                    reflectă
+                    identitatea.</p>
+            </div>
+        </div>
+
+        <div class="card h-100 text-center shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Integritate</h5>
+                <p class="card-text">De la mobilarea custom până la iluminatul ambiental, fiecare detaliu este
+                    gândit pentru confort, durabilitate și coerență vizuală.</p>
+            </div>
+        </div>
+
+
+        <h3>Expertiză</h3>
+        <div class="shadow-sm p-3 mb-5 bg-body-tertiary rounded">Acoperim o gamă variată de proiecte de design interior
+            rezidențial, spații comerciale de mici dimensiuni,
+            renovări, reorganizări de apartamente, amenajări de case, home staging și design de mobilier custom. Avem
+            experiență în coordonare cu specialiști în instalații, tâmplărie, iluminat, acustică, textile, precum și cu
+            furnizori de mobilier și echipe de execuție. Livrăm documentații complete: planuri de mobilare, propuneri
+            3D,
+            liste de materiale, detalii de execuție și asistență în implementarea întregului proiect.</div>
+
+
+        <h3>Abordare sustenabilă</h3>
+
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="bg-white p-4 rounded shadow-sm h-100">
+                    <i class="bi bi-tree fs-2 mb-3 d-block"></i>
+                    <h5 class="fw-semibold">Materiale responsabile</h5>
+                    <p class="mb-0">
+                        Lemn certificat, MDF fără formaldehidă, textile naturale, tencuieli minerale,
+                        vopsele eco fără VOC, piatră
+                        naturală locală și suprafețe durabile ușor de întreținut.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="bg-white p-4 rounded shadow-sm h-100">
+                    <i class="bi bi-lightbulb fs-2 mb-3 d-block"></i>
+                    <h5 class="fw-semibold">Iluminat & energie</h5>
+                    <p class="mb-0">
+                        Soluții de iluminat LED, scenarii luminoase eficiente, control automatizat, atenție la
+                        orientarea încăperilor și la aportul de lumină naturală.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="bg-white p-4 rounded shadow-sm h-100">
+                    <i class="bi bi-wind fs-2 mb-3 d-block"></i>
+                    <h5 class="fw-semibold">Calitatea aerului</h5>
+                    <p class="mb-0">
+                        Mobilier cu emisii reduse, ventilare corespunzătoare,
+                        sisteme de filtrare și integrarea
+                        plantelor pentru îmbunătățirea microclimatului.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="bg-white p-4 rounded shadow-sm h-100">
+                    <i class="bi bi-recycle fs-2 mb-3 d-block"></i>
+                    <h5 class="fw-semibold">Circularitate</h5>
+                    <p class="mb-0">
+                        Mobilier demontabil, piese reparabile, selecție de obiecte
+                        atemporale, proiectare orientată
+                        spre utilizare îndelungată și reconfigurabilitate.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <h2 id="proiecte">Proiecte reprezentative</h2>
+
+        <div class="shadow-sm p-4 mb-5 bg-body-tertiary rounded">
+            <div class="row align-items-center g-4">
+
+                <div class="col-md-6">
+                    <img src="architecture-.jpg" class="img-fluid rounded"
+                        alt="Living și bucătărie open-space într-un apartament urban din București">
+                </div>
+                <div class="col-md-6">
+                    <h3>Apartament M — living & bucătărie open-space, București</h3>
+                    <p>
+                        Living luminos, conturat prin nuanțe calde, texturi naturale și mobilier custom integrat.
+                        Bucătăria
+                        open-space
+                        este tratată cu fronturi mate anti-amprentă, iluminat discret sub cornișe și insulă generoasă
+                        care
+                        separă vizual circulațiile.
+                    </p>
+                    <p>
+                        Context: Apartament urban de 78 m², stil de viață activ, lucrul de acasă 2–3 zile pe săptămână.
+                        Intervenții: Reconfigurare zonă zi, spații de depozitare ascunse, iluminat pe straturi, mobilier
+                        la
+                        comandă.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="shadow-sm p-4 mb-5 bg-body-tertiary rounded">
+            <div class="row align-items-center g-4">
+
+                <div class="col-md-6">
+                    <img src="bath-1818944.jpg" class="img-fluid rounded"
+                        alt="Dormitor matrimonial și baie cu design calm și materiale naturale">
+                </div>
+                <div class="col-md-6">
+                    <h3>Casa Mesteacăn — dormitor matrimonial & baie, Brașov</h3>
+                    <p>
+                        Un ansamblu interior calm, centrat pe relaxare. Dormitorul include o paletă naturală, pat
+                        tapițat,
+                        textile groase și lumină controlată. Baia alăturată folosește piatră texturată, sticlă clară și
+                        mobilier suspendat pentru o atmosferă spa-like.
+                    </p>
+                    <p>
+                        Context: Casă unifamilială, zonă montană. Intervenții: Optimizare circulații, amenajare zonă
+                        dressing, iluminat regulabil, alegere suprafețe rezistente la umiditate.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="shadow-sm p-4 mb-5 bg-body-tertiary rounded">
+            <div class="row align-items-center g-4">
+
+                <div class="col-md-6">
+                    <img src="single-family-home.jpg" class="img-fluid rounded"
+                        alt="Cabana de munte cu design interior orientat spre natură">
+                </div>
+                <div class="col-md-6">
+                    <h3>Cabana Verde — spații de relaxare, Apuseni</h3>
+                    <p>
+                        Amenajarea unei pensiuni cu focus pe confort, intimitate și legătura cu natura. Lemnul natur,
+                        piatra
+                        locală și țesăturile tradiționale sunt integrate într-un limbaj modern, cu accent pe lumina
+                        caldă
+                        ambientală.
+                    </p>
+                    <p>
+                        Context: Relief în trepte, peisaj forestier. Program: 10 camere, living comun, spații de lounge
+                        și
+                        terase exterioare.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <h2 id="servicii">Servicii și prețuri</h2>
+
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+            <div class="col">
+                <div class="card h-100">
+                    <img src="living-room-couch-interior-room-584399.jpeg" class="card-img-top"
+                        alt="Living modern amenajat cu mobilier contemporan">
+                    <div class="card-body">
+                        <h4 class="card-title">Consultanță de design interior</h4>
+                        <p class="card-text">Ședințe de evaluare a spațiului, clarificarea nevoilor, soluții practice
+                            pentru
+                            optimizarea livingului, bucătăriei, băii sau dormitorului. Include recomandări de mobilier,
+                            cromatică, iluminat și funcționalitate.</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-body-secondary">Tarif: 350 RON / oră</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100">
+                    <img src="inner-space.jpg" class="card-img-top"
+                        alt="Amenajare interioară rezidențială cu lumină naturală">
+                    <div class="card-body">
+                        <h4 class="card-title">Proiect complet de design interior - locuințe<span
+                                class="badge text-bg-secondary">Popular</span></h4>
+                        <p class="card-text">Concept, moodboard, planuri tehnice, propuneri 3D, selecție materiale,
+                            mobilier
+                            custom, coordonare execuție și styling final. Suport pe tot parcursul implementării.</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-body-secondary">Tarif: De la 18.000 RON / apartament</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100">
+                    <img src="interior-1944348.jpg" class="card-img-top"
+                        alt="Amenajare interioară rezidențială cu lumină naturală">
+                    <div class="card-body">
+                        <h4 class="card-title">Design interior pentru spații comerciale mici</h4>
+                        <p class="card-text">Concept de identitate, mobilare optimizată, soluții de iluminat, fluxuri
+                            ergonomice, consultanță pentru materiale rezistente la trafic intens. Alt imagine: Spațiu
+                            comercial modern cu mobilier custom și iluminat direcționat.</p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-body-secondary">Tarif: De la 12.000 RON / proiect</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2>Testimoniale</h2>
+
+        <div class="container my-5">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <figure class="p-4 shadow-sm bg-body-tertiary rounded">
+                        <blockquote class="blockquote">
+                            <p>Un proces extrem de clar, cu multă atenție la detalii și un rezultat impecabil.</p>
+                        </blockquote>
+                        <figcaption class="blockquote-footer mt-3">
+                            Client rezidențial <cite title="Source Title">București</cite>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <div class="col-md-4">
+                    <figure class="p-4 shadow-sm bg-body-tertiary rounded">
+                        <blockquote class="blockquote">
+                            <p>Spațiul nostru comercial a fost complet transformat, atât estetic cât și funcțional.</p>
+                        </blockquote>
+                        <figcaption class="blockquote-footer mt-3">
+                            Antreprenor <cite>Brașov</cite>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <div class="col-md-4">
+                    <figure class="p-4 shadow-sm bg-body-tertiary rounded">
+                        <blockquote class="blockquote">
+                            <p>Recomand pentru abordarea calmă, structurată și soluțiile sustenabile.</p>
+                        </blockquote>
+                        <figcaption class="blockquote-footer mt-3">
+                            Familie tânără <cite>Cluj</cite>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+
+        <h2 id="contact">Contact</h2>
+        <form action="mailto:gavriliucolivia65@gmail.com" method="post" enctype="text/plain">
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" placeholder="name@example.com" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Mesaj</label>
+                <textarea class="form-control" rows="4" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-dark">
+                Trimite mesaj
+            </button>
+        </form>
+
+        <footer class="bg-body-tertiary mt-5 pt-5 pb-4">
+            <div class="container">
+                <div class="row text-center text-md-start gy-4 align-items-center">
+                    <div class="col-md-4">
+                        <h5 class="fw-semibold">Studio Arhitectură</h5>
+                        <p class="mb-1">Andrei Popescu</p>
+                        <small class="text-body-secondary">
+                            Design interior & arhitectură
+                        </small>
+                    </div>
+
+                    <div class="col-md-4">
+                        <h5 class="fw-semibold">Contact</h5>
+
+                        <p class="mb-2">
+                            <i class="bi bi-envelope me-2"></i>
+                            <a href="mailto:prenume.nume@exemplu.com" class="text-decoration-none text-body">
+                                andrei.popescu@exemplu.com
+                            </a>
+                        </p>
+
+                        <p class="mb-2">
+                            <i class="bi bi-whatsapp me-2"></i>
+                            <a href="https://wa.me/40123456789" target="_blank" class="text-decoration-none text-body">
+                                +40 743 845 791
+                            </a>
+                        </p>
+
+                        <p class="mb-0">
+                            <i class="bi bi-geo-alt me-2"></i>
+                            București
+                        </p>
+                    </div>
+
+                    <div class="col-md-4 text-md-end">
+                        <h5 class="fw-semibold">Social media</h5>
+
+                        <a href="https://instagram.com/" target="_blank" class="text-body fs-4 me-3">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+
+                        <a href="mailto:prenume.nume@exemplu.com" class="text-body fs-4 me-3">
+                            <i class="bi bi-google"></i>
+                        </a>
+
+                        <a href="https://wa.me/40743845791" target="_blank" class="text-body fs-4">
+                            <i class="bi bi-whatsapp"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+                <hr class="my-4">
+
+                <div class="text-center">
+                    <small class="text-body-secondary">
+                        © 2025 Studio Arhitectură Andrei Popescu
+                    </small>
+                </div>
+            </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+            integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+            crossorigin="anonymous"></script>
+</body>
+
+</html>
